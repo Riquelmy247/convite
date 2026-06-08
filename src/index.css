@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2f4f3e;
+  --color-secondary: #a8c5a0;
+  --color-cream: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Cormorant Garamond", "Georgia", "Times New Roman", serif;
+  background-color: #ffffff;
+  color: #2f4f3e;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: "Playfair Display", "Georgia", serif;
+}
+
+.font-body {
+  font-family: "Cormorant Garamond", "Georgia", serif;
+}
+
+::selection {
+  background-color: #a8c5a0;
+  color: #2f4f3e;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a8c5a0;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2f4f3e;
+}
