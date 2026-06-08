@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#2F4F3E"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#A8C5A0" letter-spacing="2">AR</text>
+  <path d="M8 52 Q20 44 32 48 Q44 52 56 44" stroke="#A8C5A0" stroke-width="1" fill="none" opacity="0.5"/>
+  <ellipse cx="20" cy="44" rx="4" ry="2" fill="#A8C5A0" opacity="0.3" transform="rotate(-20 20 44)"/>
+  <ellipse cx="44" cy="46" rx="4" ry="2" fill="#A8C5A0" opacity="0.3" transform="rotate(15 44 46)"/>
+</svg>
