@@ -22,17 +22,11 @@ const weddingData = {
       address: "Anel Viário St. Oeste - Luizote de Freitas, Uberlândia - MG, 38400-402",
       time: "16h00",
     },
-    // reception: {
-    //   title: "Recepção",
-    //   venue: "Salão de Festas Bosque Encantado",
-    //   address: "Estrada do Vale Verde, 1200 — Serra da Cantareira, São Paulo — SP",
-    //   time: "18h00",
-    // },
   },
 
   story: {
     title: "Nossa História",
-    text: "Nos conhecemos em um dia ensolarado de primavera, quando o destino — ou talvez a natureza — nos uniu em um caminho florido. Desde então, cada momento compartilhado se tornou uma página de uma história escrita com carinho, risadas e sonhos. Hoje, com o coração cheio de gratidão, convidamos você a fazer parte do capítulo mais especial das nossas vidas.",
+    text: "Uma história que começou na adolescência, quando dois corações se encontraram e descobriram que o amor podia ser lar. Entre sonhos, risadas e planos, fomos crescendo juntos e aprendendo que o melhor de nós só existe quando estamos um ao lado do outro. Celebramos não apenas um dia, mas a promessa de uma vida inteira feita de amor e fé.",
     imageAlt: "Annaylle e Riquelmy em um momento especial",
   },
 
@@ -56,11 +50,11 @@ const weddingData = {
   ],
 
   photos: {
-    hero: "/images/casal1.jpg",
-    story: "/images/casal2.jpg",
-    section1: "/images/casal3.jpg",
-    section2: "/images/casal4.jpg",
-    fullWidth: "/images/casal1.jpg",
+    hero: "./images/casal1.jpg",
+    story: "./images/foto.jpg",
+    section1: "./images/casal3.jpg",
+    section2: "./images/casal4.jpg",
+    fullWidth: "./images/casal1.jpg",
   },
 
   countdown: {
