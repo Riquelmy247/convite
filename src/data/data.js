@@ -158,7 +158,7 @@ const weddingData = {
 
   colors: {
     primary: "#2F4F3E",
-    secondary: "#A8C5A0",
+    secondary: "#94b08c",
     white: "#FFFFFF",
   },
 };
